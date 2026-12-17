@@ -5,4 +5,4 @@ compatibility_date = "2026-12-17"
 [[d1_databases]]
 binding = "DB"
 database_name = "azar-production"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "33cf0c57-d678-4f6b-8674-83f3a81c6404"
